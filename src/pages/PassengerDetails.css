@@ -1,0 +1,114 @@
+/* Page background */
+.passenger-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  /* Main card */
+  .passenger-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 520px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    animation: slideUp 0.5s ease;
+  }
+  
+  /* Heading */
+  .passenger-card h2 {
+    text-align: center;
+    margin-bottom: 6px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+  
+  .passenger-card p {
+    text-align: center;
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 25px;
+  }
+  
+  /* Input group */
+  .input-group {
+    margin-bottom: 18px;
+  }
+  
+  .input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #374151;
+    font-weight: 500;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  
+  .input-group input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  }
+  
+  /* Seat info */
+  .seat-info {
+    background: #f1f5f9;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1e293b;
+    margin-bottom: 20px;
+  }
+  
+  /* Button */
+  .proceed-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: #fff;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .proceed-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+  }
+  
+  /* Animation */
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 480px) {
+    .passenger-card {
+      padding: 22px;
+    }
+  }
+  
